@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 420" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#15384d"/>
+      <stop offset=".58" stop-color="#11796f"/>
+      <stop offset="1" stop-color="#72bca5"/>
+    </linearGradient>
+    <radialGradient id="sun">
+      <stop stop-color="#fff5c9" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#f8d17a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hills" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#4c9a89"/>
+      <stop offset="1" stop-color="#1b665f"/>
+    </linearGradient>
+    <linearGradient id="train" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f8fbf7"/>
+      <stop offset="1" stop-color="#c5e1d8"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1440v420H0z"/>
+  <circle cx="1125" cy="111" r="118" fill="url(#sun)"/>
+  <circle cx="1125" cy="111" r="38" fill="#ffe5a0" fill-opacity=".72"/>
+  <path d="M0 262 171 145l136 93 204-157 165 147 179-125 157 137 181-113 247 135v163H0z" fill="#2c726c" fill-opacity=".66"/>
+  <path d="m0 298 202-96 150 69 189-103 179 101 177-68 166 75 186-83 191 93v134H0z" fill="url(#hills)" fill-opacity=".86"/>
+  <path d="M0 344c188-43 303-27 474 9 166 34 258 26 415-13 195-48 351-44 551 2v78H0z" fill="#164f4d" fill-opacity=".76"/>
+  <g stroke="#fff0c8" stroke-opacity=".88" stroke-width="5">
+    <path d="M966 91v264m0-188h56m-56 0 27 27m417-103v264m0-188h-56m56 0-27 27"/>
+    <path d="M908 183h590M950 197h506" stroke-width="5"/>
+    <path d="m913 183 37 14m543-14-37 14" stroke-opacity=".72"/>
+  </g>
+  <g fill="#e2f2df" fill-opacity=".58">
+    <circle cx="807" cy="91" r="3"/>
+    <circle cx="856" cy="132" r="2"/>
+    <circle cx="966" cy="66" r="2.5"/>
+    <circle cx="1285" cy="189" r="3"/>
+    <circle cx="1361" cy="83" r="2"/>
+  </g>
+  <path d="M742 365h698M861 334h579M973 305h467" stroke="#f1e7c9" stroke-opacity=".72" stroke-width="5"/>
+  <path d="m785 420 150-118m4 118 105-118m82 118 64-118m77 118 32-118m105 118-2-118" stroke="#f1e7c9" stroke-opacity=".65" stroke-width="5"/>
+  <g transform="translate(1012 213)">
+    <path d="M0 69c0-22 17-39 39-39h281c30 0 55 24 55 54v77H0z" fill="url(#train)"/>
+    <path d="M0 69c0-22 17-39 39-39h281c30 0 55 24 55 54v19H0z" fill="#e9f4ed"/>
+    <path d="M33 59c0-8 7-15 15-15h50v42H33zm79-15h61v42h-61zm90 0h61v42h-61zm89 0h25c18 0 33 15 33 33v9h-58z" fill="#28736e"/>
+    <path d="M0 106h375v18H0z" fill="#e7ad55"/>
+    <path d="M28 140h15m44 0h15m182 0h15m43 0h15" stroke="#a8c9bf" stroke-linecap="round" stroke-width="5"/>
+    <circle cx="68" cy="165" r="17" fill="#143a4a"/>
+    <circle cx="68" cy="165" r="7" fill="#b9d6cb"/>
+    <circle cx="311" cy="165" r="17" fill="#143a4a"/>
+    <circle cx="311" cy="165" r="7" fill="#b9d6cb"/>
+    <path d="M376 95h18" stroke="#ffe8aa" stroke-linecap="round" stroke-width="8"/>
+  </g>
+</svg>
