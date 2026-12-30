@@ -17,6 +17,7 @@ Use Node.js 20.19+ or 22.12+. Run the commands below from the project root.
    ```env
    ANTHROPIC_API_KEY=your_anthropic_api_key
    IRCTC_API_KEY=your_irctc_api_key
+   ANTHROPIC_MODEL=claude-sonnet-5-6
    ```
 
    Keep real keys in `.env` only; do not commit them.
