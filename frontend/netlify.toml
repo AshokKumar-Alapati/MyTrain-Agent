@@ -1,0 +1,3 @@
+[build]
+  # Vite writes the built app here. Relative to the base directory (frontend).
+  publish = "dist"
