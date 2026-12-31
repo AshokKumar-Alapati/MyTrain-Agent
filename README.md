@@ -33,7 +33,7 @@ Use Node.js 20.19+ or 22.12+. Run the commands below from the project root.
 4. In a second terminal, start the frontend:
 
    ```sh
-   npm run dev
+    npm run dev
    ```
 
    Vite serves the frontend at [http://localhost:5173](http://localhost:5173).
