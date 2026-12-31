@@ -9,7 +9,7 @@ Use Node.js 20.19+ or 22.12+. Run the commands below from the project root.
 1. Install dependencies:
 
    ```sh
-   npm install
+ npm install
    ```
 
 2. Copy `.env.example` to `.env` in the project root and set your API keys:
